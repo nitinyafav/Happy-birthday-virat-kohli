@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script type="text/javascript">
+	atOptions = {
+		'key' : '4d00890a497883f2c8ee0b3ed60d6e02',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4d00890a497883f2c8ee0b3ed60d6e02/invoke.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Virat Kohli 🎂</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at center, #001f3f 30%, #000 90%);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+body::before {
+  content: "";
+  background: url('https://i.imgur.com/hl6E8m1.jpg') no-repeat center/cover;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  filter: blur(6px) brightness(0.5);
+}
+h1 {
+  font-size: 2.5em;
+  margin-top: 1em;
+  color: #00bfff;
+  text-shadow: 0 0 15px #00bfff, 0 0 30px #0099ff;
+  animation: glow 2s infinite alternate;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 10px #0099ff; }
+  to { text-shadow: 0 0 25px #00ffff, 0 0 45px #0099ff; }
+}
+p.wish {
+  font-size: 1.2em;
+  margin: 10px auto 20px;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #e0f7ff;
+}
+img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.5);
+}
+#countdown {
+  margin-top: 20px;
+  font-size: 1.3em;
+  color: #00eaff;
+}
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-top: 15px;
+  width: 60%;
+  max-width: 250px;
+  text-align: center;
+  font-size: 1em;
+}
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  box-shadow: 0 0 10px #007bff;
+  transition: 0.3s;
+}
+button:hover {
+  background: #00bfff;
+}
+#shareSection {
+  display: none;
+  margin-top: 20px;
+}
+a.share-btn {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+a.instagram {
+  background: #E1306C;
+}
+#likeCount {
+  font-size: 1.2em;
+  margin-top: 5px;
+  color: #00ffff;
+}
+footer {
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: #bbb;
+}
+</style>
+</head>
+
+<body>
+<h1>Happy Birthday Virat Kohli 🎉</h1>
+
+<!-- ✅ अपनी ब्लॉगर इमेज का लिंक यहाँ पेस्ट करें -->
+<img src<a <a href="https://ibb.co/v6W896dD"><img src="https://i.ibb.co/v6W896dD/IMG-20241105-084721-191.jpg" alt="IMG-20241105-084721-191" border="0"></a>
+
+<p class="wish">"King Kohli — the Pride of India!<br>
+May your passion keep inspiring billions.<br>
+Wishing you a legendary 37th Birthday!"</p>
+
+<div id="countdown"></div>
+
+<input type="text" id="userName" placeholder="Enter your name" />
+<br>
+<button id="likeBtn">👍 Like</button>
+<div id="likeCount">Likes: 0</div>
+
+<div id="shareText" style="display:none; margin-top:15px; font-size:1.1em; color:#00ffff;">
+  Share your Virat Paglu friend 🎉
+</div>
+
+<div id="shareSection">
+  <p style="margin:10px 0;">Your Share Link:</p>
+  <a id="shareLink" href="#" style="color:#00eaff; word-wrap:break-word;"></a><br>
+  <a id="whatsappShare" class="share-btn">Share on WhatsApp</a>
+  <a id="instaShare" class="share-btn instagram">Share on Instagram</a>
+</div>
+
+<footer>💙 Made with love for Virat Fans</footer>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/audio/2023/03/24/audio_cad5e3b2dc.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Countdown Timer for 5th November
+function updateCountdown() {
+  const targetDate = new Date("Nov 5, 2025 00:00:00").getTime();
+  const now = new Date().getTime();
+  const diff = targetDate - now;
+
+  if (diff <= 0) {
+    document.getElementById("countdown").innerText = "🎂 It's Virat's Birthday Today!";
+    return;
+  }
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const mins = Math.floor((diff / (1000 * 60)) % 60);
+  const secs = Math.floor((diff / 1000) % 60);
+
+  document.getElementById("countdown").innerText =
+    `⏳ ${days}d ${hours}h ${mins}m ${secs}s until Virat's Birthday 🎂`;
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// Like Button
+let likeCount = 0;
+document.getElementById("likeBtn").addEventListener("click", () => {
+  likeCount++;
+  document.getElementById("likeCount").innerText = `Likes: ${likeCount}`;
+  document.getElementById("shareText").style.display = "block";
+});
+
+// Share Link Generator
+const params = new URLSearchParams(window.location.search);
+const fromName = params.get("from");
+
+if (fromName) {
+  document.querySelector("h1").innerText = `Happy Birthday from ${fromName} 🎉`;
+}
+
+function generateShareLink() {
+  const name = document.getElementById("userName").value.trim();
+  if (!name) return alert("Please enter your name first!");
+  const link = `${window.location.origin}${window.location.pathname}?from=${encodeURIComponent(name)}`;
+  document.getElementById("shareLink").innerText = link;
+  document.getElementById("shareLink").href = link;
+  document.getElementById("shareSection").style.display = "block";
+
+  const whatsappMsg = `🎉 Happy Birthday Virat Kohli 🎂 from ${name}! 👉 ${link}`;
+  document.getElementById("whatsappShare").href = `https://wa.me/?text=${encodeURIComponent(whatsappMsg)}`;
+  
+  const instaMsg = `https://www.instagram.com/direct/new/?text=${encodeURIComponent(whatsappMsg)}`;
+  document.getElementById("instaShare").href = instaMsg;
+}
+
+const shareBtn = document.createElement("button");
+shareBtn.innerText = "Generate Share Link";
+shareBtn.onclick = generateShareLink;
+document.body.insertBefore(shareBtn, document.getElementById("shareSection"));
+</script><script type="text/javascript">
+	atOptions = {
+		'key' : '4d00890a497883f2c8ee0b3ed60d6e02',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/4d00890a497883f2c8ee0b3ed60d6e02/invoke.js"></script>
+</body>
+</html>
